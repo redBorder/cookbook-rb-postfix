@@ -1,6 +1,13 @@
 cookbook-rb-postfix CHANGELOG
 ===============
 
+## 0.0.7
+
+  - Miguel Negrón
+    - [828be6b] Merge pull request #6 from redBorder/feature/sbom
+  - manegron
+    - [828be6b] Generate the SBOM and the vulnerability report of each release
+
 ## 0.0.6
 
   - manegron
