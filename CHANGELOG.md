@@ -1,6 +1,13 @@
 cookbook-rb-postfix CHANGELOG
 ===============
 
+## 0.0.9
+
+  - Miguel Negrón
+    - [94d6926] Merge pull request #11 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [62d693a] Update the pinned actions to their Node 24 versions
+
 ## 0.0.8
 
   - Miguel Negrón
